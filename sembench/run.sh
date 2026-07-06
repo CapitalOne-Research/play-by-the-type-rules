@@ -7,11 +7,12 @@ OFFLINE_MODE=0
 
 # Format: "split:scale_factor"
 SCENARIO_SCALE_ENTRIES=(
-  "movie:2000",
-  "mmqa:200",
+  "movie:2000"
+  "mmqa:200"
   "wildlife:200"
   "cars:19672"
   "ecomm:500"
+# Below will run the experiments in 'Scalability to Large Databases' from 4.1
 #  "ecomm:250"
 #  "ecomm:1000"
 #  "ecomm:2000"
@@ -91,7 +92,7 @@ for entry in "${SCENARIO_SCALE_ENTRIES[@]}"; do
       enable_early_exit="${enable_early_exit:-true}"
       enable_constrained_decoding="${enable_constrained_decoding:-true}"
         out_label="${system}"
-#        out_label+="_sf${scale_factor}"
+        out_label+="_sf${scale_factor}"
         [[ -n "$n_parallel" ]]           && out_label+="_np${n_parallel}"
         [[ -n "$enable_cascade_filter" ]] && out_label+="_cf${enable_cascade_filter}"
         [[ -n "$enable_constrained_decoding" ]] && out_label+="_cd${enable_constrained_decoding}"

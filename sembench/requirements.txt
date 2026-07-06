@@ -1,3 +1,4 @@
 cdlib
-blendsql
+blendsql # This is just for some general database / logging utils, we create a separate blendsql uv env for actual benchmarking
 pynvml
+vllm==0.21.0
