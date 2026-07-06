@@ -5,7 +5,7 @@ Query language implementation can be found in the [blendsql](https://github.com/
 
 For the HybridQA ablations with type constraints from *Play by the Type Rules*, see [hybridqa](./hybridqa).
 
-For the SemBench benchmark from *Large Databases Need Small, Open-Weight Languag Models*, see [sembench](./sembench).
+For the SemBench benchmark from *Large Databases Need Small, Open-Weight Language Models*, see [sembench](./sembench).
 
 ## Citations
 
